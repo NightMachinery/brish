@@ -77,14 +77,14 @@ tests = ["asttokens (>=2.1.0)", "coverage", "coverage-enable-subprocess", "ipyth
 
 [[package]]
 name = "icecream"
-version = "2.2.0"
+version = "2.3.0"
 description = "Never use print() to debug again: inspect variables, expressions, and program execution with a single, simple function call."
 optional = false
 python-versions = "*"
 groups = ["main"]
 files = [
-    {file = "icecream-2.2.0-py3-none-any.whl", hash = "sha256:f8df7343b3e787023eec22f42fbe4722df2f93099d394fd820b91e16b2e6cb56"},
-    {file = "icecream-2.2.0.tar.gz", hash = "sha256:9d7f244187f00a13f4ac77d176990e187e9c279d6cac4f7548e338291ad97343"},
+    {file = "icecream-2.3.0-py3-none-any.whl", hash = "sha256:90c8fc7554d9de0bec3f21730bc5704819f0b45fb6ec43099b885069b9ad90b9"},
+    {file = "icecream-2.3.0.tar.gz", hash = "sha256:5fc512b2c8b858e9b2daf32fada338f1f0c2615db8a2e39fd71c633a0dc6c907"},
 ]
 
 [package.dependencies]
